@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ml-api-config
+data:
+  APP_VERSION: "3.0"
+  PREDICTION_MULTIPLIER: "2"
